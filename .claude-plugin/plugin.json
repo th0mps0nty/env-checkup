@@ -1,0 +1,8 @@
+{
+  "name": "env-checkup",
+  "description": "Triple-check, back up, then optimize a machine's shell and developer dotfiles (zsh/bash/fish). Enforces a mandatory backup before any edit and never prints secrets. Adds an /env-checkup skill to Claude Code.",
+  "author": {
+    "name": "Tyler Thompson",
+    "email": "web.duder@gmail.com"
+  }
+}
